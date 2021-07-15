@@ -11,4 +11,5 @@ https://www.w3schools.com/html/html_styles.asp
 <p style="color:red;">This is a paragraph.</p>
 <p style="background-color:tomato;">This is a paragraph.</p>
 <p class="center">Center this text!</p>
+<p style="text-align:center">Center this text!</p>
 ```

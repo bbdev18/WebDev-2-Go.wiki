@@ -1,15 +1,29 @@
-https://www.youtube.com/watch?v=YnrgBeIRtvo
+# wsgi: gunicorn or uwsgi
 
-wsgi: gunicorn or uwsgi
+https://www.youtube.com/watch?v=YnrgBeIRtvo
 
 python app/django <-> wsgi <-> web server (nginx)
 nginx - reverse proxy (decides what to do
 with user requests) can server static files, 
 django cant serve reverse proxy
 
+-----------
+
+https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-18-04
+
+
+https://stackoverflow.com/questions/13634574/how-to-make-nginx-to-listen-to-server-nameport
+
+
+https://docs.gunicorn.org/en/stable/run.html
+
+https://docs.djangoproject.com/en/4.0/howto/deployment/wsgi/gunicorn/
+
+https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-gunicorn-and-nginx-on-ubuntu-18-04
+
 
 ----------------
-Setup ssl:
+# Setup ssl
 
 
 https://www.youtube.com/watch?v=dYdv6pkCufk
